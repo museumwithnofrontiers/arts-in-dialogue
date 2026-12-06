@@ -1,8 +1,8 @@
 // The old addresses of this exhibition's legacy site and the record each one
 // opens here: a fixed list kept in the site (Inventory Principles, "Old
 // legacy addresses are redirected from a fixed list kept in the site").
-// Written once, on 2026-12-06, from the data package's items, partners and tags
-// (58 items, 30 partners, 71 tags). The ids are stable across
+// Written once, on 2026-12-06, from the data package's items, partners, tags
+// and themes (58 items, 30 partners, 71 tags, 14 themes). The ids are stable across
 // re-imports, and a new record never has a legacy address, so the list
 // doesn't grow.
 //
@@ -10,7 +10,9 @@
 // segments joined by "/", lowercase. partners: "<country>/<legacy id>" of a
 // legacy partner page (/partner/… and /partner-objects/…), hidden partners
 // left out as before. tags: a legacy facet value in an old collection
-// address (?material=…), the tag's legacy id.
+// address (?material=…), the tag's legacy id. themes: a legacy theme
+// number in an old collection address (?theme=…&subtheme=…), legacy's
+// theme id, and the theme or sub-theme it names here.
 export const legacyPaths = Object.freeze({
   items: Object.freeze({
     "mwnf3/monuments/bar/at/mon11/43": "998e991a-2cc4-5639-8635-5be3bb4c0eb9",
@@ -176,5 +178,21 @@ export const legacyPaths = Object.freeze({
     "type_2281": "0ef29bfb-00a1-58a4-9718-4afd68637c22",
     "type_23d6": "d6be0ad2-020f-537d-bae1-9db01bf55f31",
     "type_2462": "ae23092a-37d0-50b0-af88-a0fbf863e24a",
+  }),
+  themes: Object.freeze({
+    "0": "6c8e1f1c-aa9e-591c-be20-dd9a5adb7865",
+    "1": "76712036-29c9-525a-b38e-99ca6250d129",
+    "2": "5d19ad8f-0894-591b-8df7-ad85c5422ba7",
+    "3": "88aea3c9-4192-5c5c-a306-3400fa165a02",
+    "4": "a839df9b-0e81-50a7-9d04-0084b220b16e",
+    "5": "6688d259-e149-5de4-963a-0c384207c06c",
+    "6": "1826fa81-ee6a-5e98-965e-61202d3b459f",
+    "7": "16626953-50ef-56fa-bd57-e9dc1cfa848a",
+    "8": "b29d3c22-7432-5299-8bf4-fcf6f4ea551c",
+    "9": "0446259a-6e19-5a60-b07c-ed263100ae84",
+    "10": "b1836200-a169-5585-94c1-c887c5fd5b2b",
+    "11": "058816c6-5b8b-59ac-a0a8-45684a40b485",
+    "12": "4b21cdf8-ea82-5bb5-9fa1-e85d2b24dcaa",
+    "13": "eafc68e4-60c9-5ab8-8fe1-1fdaf0e60e26",
   }),
 })
