@@ -4,13 +4,12 @@ import manifest from '@museumwnf/arts-in-dialogue-data'
 import partnerNames from '@museumwnf/arts-in-dialogue-data/translations/partners.en.json'
 import dynastyNames from '@museumwnf/arts-in-dialogue-data/translations/dynasties.en.json'
 import ownTexts from '../locales/en.json'
-import config, { noticeProjects } from '../src/dataset.config.js'
+import config from '../src/dataset.config.js'
 
 // The exhibition family's smoke test, run against this exhibition's own
 // package (@museumwnf/viewer-layout/dxa/testing).
 describeExhibitionSmoke({
   config,
-  noticeProjects,
   sharedTexts,
   ownTexts,
   manifest,
