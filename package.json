@@ -15,7 +15,7 @@
     "namespace": "artsInDialogue"
   },
   "dependencies": {
-    "@museumwnf/arts-in-dialogue-data": "^1.0.40",
+    "@museumwnf/arts-in-dialogue-data": "^1.0.41",
     "@museumwnf/viewer-core": "^4.0.0",
     "@museumwnf/viewer-i18n": "^7.2.1",
     "@museumwnf/viewer-layout": "^3.104.0",
